@@ -1,35 +1,146 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=3B82F6&center=true&vCenter=true&width=620&lines=Jasmeen+Kaur;Backend%2C+Systems+%26+AI+Engineering;IIIT+Vadodara+'27+%C2%B7+IC3AI+Author" alt="Typing Banner" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=3B82F6&center=true&vCenter=true&width=650&lines=Jasmeen+Kaur;Backend+%26+Systems+Engineering;Building+AI-powered+Applications;Open+Source+Contributor" alt="Typing Banner" />
 
-<br />
+<br/>
 
-<a href="https://www.linkedin.com/in/jasmeen-kaur-66a5a6312/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:1425jasmeenkaur@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://leetcode.com/u/JasmeenKaur25/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://www.codechef.com/users/jasmeen25"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<a href="https://www.linkedin.com/in/jasmeen-kaur-66a5a6312/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:1425jasmeenkaur@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+<a href="https://leetcode.com/u/JasmeenKaur25/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://www.codechef.com/users/jasmeen25">
+  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
 
-<br />
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jasmeen39&color=3B82F6&label=profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Jasmeen39&color=3B82F6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
 ---
 
-### About
+## About Me
 
-Final-year B.Tech CSE student at **IIIT Vadodara** (2027) building backend systems, developer tools, and evaluated LLM pipelines.
+I'm a final-year Computer Science student at **IIIT Vadodara (2027)** interested in backend engineering, developer tools, and AI systems.
 
-- Currently building **[Gapwise](https://github.com/Jasmeen39/Gapwise)** — an explainable DSA learning-gap engine in Go, PostgreSQL 17, React 19, and Docker.
-- Research: Benchmarked 6 open-source LLMs with QLoRA & FAISS RAG at **NIT Kurukshetra** (**IC3AI accepted paper**).
-- Open source: Merged Rust CLI fix in **[OSCG 2026 (`ppmm` PR #90)](https://github.com/Sumangal44/ppmm/pull/90)** and test harness refactor in **[DBpedia (`neural-extraction-framework` PR #58)](https://github.com/dbpedia/neural-extraction-framework/pull/58)**.
-- Competitive programming: **250+** on LeetCode & **250+** on CodeChef.
+- Currently building **[Gapwise](https://github.com/Jasmeen39/Gapwise)**, an explainable DSA learning-gap detection engine using Go, PostgreSQL, and React.
+- Researching LLM hallucination detection and factual consistency. My work with NIT Kurukshetra resulted in an **accepted IC3AI paper**.
+- Contributing to open source, with merged PRs in **[ppmm](https://github.com/Sumangal44/ppmm/pull/90)** and **[DBpedia](https://github.com/dbpedia/neural-extraction-framework/pull/58)**.
+- Solved **250+ problems on LeetCode and 250+ on CodeChef**, strengthening my problem-solving skills.
 
 ---
 
-### Stack
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Gapwise](https://github.com/Jasmeen39/Gapwise)
+
+A learning-gap detection platform that analyzes DSA practice history and concept prerequisites to recommend what learners should work on next.
+
+**Stack:** Go · React · TypeScript · PostgreSQL
+
+</td>
+<td width="50%" valign="top">
+
+### [AI Maintainer Agent](https://github.com/Jasmeen39/ai-maintainer)
+
+A human-in-the-loop AI agent designed to assist open-source maintainers with repository maintenance workflows.
+
+**Focus:** AI Agents · LLMs · Developer Tools
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LLM Hallucination Detection
+
+Research on uncertainty-aware hallucination detection and factual consistency in large language models.
+
+**Focus:** QLoRA · RAG · FAISS · LLM Evaluation
+
+</td>
+<td width="50%" valign="top">
+
+### Alumni Connect Portal
+
+A full-stack platform connecting alumni and students through a centralized portal.
+
+**Stack:** Next.js · React · Node.js · MySQL
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+**Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,go" alt="Languages"/>
+</p>
+
+**Frontend & Backend**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,html,css" alt="Development"/>
+</p>
+
+**Databases & Infrastructure**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,githubactions,linux,vscode" alt="Tools"/>
+</p>
+
+**AI / ML**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch"/>
+</p>
+
+LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
+
+---
+
+## Open Source Contributions
+
+| Project | Contribution |
+|---|---|
+| [ppmm](https://github.com/Sumangal44/ppmm/pull/90) | Rust CLI fix — PR #90 |
+| [DBpedia](https://github.com/dbpedia/neural-extraction-framework/pull/58) | Test harness refactor — PR #58 |
+
+---
+
+## GitHub Statistics
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,go,py,ts,js,react,nodejs,flask,postgres,mysql,docker,git,github,githubactions,linux&perline=8" alt="Tech Stack" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jasmeen39&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jasmeen39&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Jasmeen39&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**Always learning. Always building.**
+
 </div>
