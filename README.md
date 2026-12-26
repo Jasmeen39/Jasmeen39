@@ -18,10 +18,19 @@
 
 I'm a final-year Computer Science student at **IIIT Vadodara (2027)** interested in backend engineering, developer tools, and AI systems.
 
-- Currently building **[Gapwise](https://github.com/Jasmeen39/Gapwise)**, an explainable DSA learning-gap detection engine using Go, PostgreSQL, and React.
-- Researching LLM hallucination detection and factual consistency. My work with NIT Kurukshetra resulted in an **accepted IC3AI paper**.
-- Contributing to open source (recent PRs update automatically below).
-- Solved **275+ problems on LeetCode and 270+ on CodeChef**.
+- Currently building **[Gapwise](https://github.com/Jasmeen39/Gapwise)**, an explainable DSA learning-gap detection engine using Go, PostgreSQL 17, React 19, and Docker.
+- Researching LLM hallucination mitigation and evaluation. My work with **NIT Kurukshetra** resulted in an **accepted IC3AI paper**.
+- Contributing to open source (recent pull requests update automatically below).
+- Solved **275+ problems on LeetCode and 250+ on CodeChef**.
+
+---
+
+## Research
+
+**LLM Hallucination Mitigation & Evaluation — NIT Kurukshetra (May–Jul 2026)**
+- **Accepted Paper at IC3AI** — Benchmarked base, QLoRA fine-tuned, and FAISS RAG-enhanced variants across 6 open-source LLMs (Mistral-7B, Llama-3-8B, Gemma-7B, Qwen 2.5, Phi-3 Mini, TinyLlama) on 25K+ Natural Questions samples.
+- Indexed **100,000 Wikipedia articles** in FAISS with SentenceTransformers retrieval; **Mistral-7B + RAG** improved ROUGE-1 from `0.3438` to **`0.4339`** and BLEU from `0.0856` to **`0.1328`**.
+- Fine-tuned Mistral-7B, Llama-3-8B, and Gemma-7B on a specialized **7,454-pair military-domain QA dataset**.
 
 ---
 
@@ -60,11 +69,11 @@ A multilingual RAG assistant using Groq LLMs, HuggingFace embeddings, and WhatsA
 </td>
 <td width="50%" valign="top">
 
-### Alumni Connect Portal
+### [Alumni Connect Portal](https://github.com/Jasmeen39/ALUMNI-CONNECT-PORTAL)
 
-A full-stack platform connecting alumni and students through a centralized portal.
+A full-stack alumni networking portal supporting 3+ user roles with JWT authentication and RBAC middleware.
 
-**Stack:** Next.js · React · Node.js · MySQL
+**Stack:** JavaScript · Node.js · JWT · RBAC
 
 </td>
 </tr>
@@ -112,12 +121,6 @@ LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
 ## GitHub Statistics
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jasmeen39&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jasmeen39&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-
-<br/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=Jasmeen39&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
