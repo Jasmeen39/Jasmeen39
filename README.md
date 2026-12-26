@@ -115,11 +115,23 @@ LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
 
 <!-- START_OSS -->
 
-| Repository | PR | Contribution |
-|---|---|---|
-| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | [#3746](https://github.com/ed-donner/llm_engineering/pull/3746) | Add Day 1 Ollama Llama 3 exercise |
-| [Sumangal44/ppmm](https://github.com/Sumangal44/ppmm) | [#90](https://github.com/Sumangal44/ppmm/pull/90) | Fix: CLI exits with non-zero status on failure (Issue #42) |
-| [Jasmeen39/IPO](https://github.com/Jasmeen39/IPO) | [#1](https://github.com/Jasmeen39/IPO/pull/1) | Master |
+### Merged Pull Requests
+| Repository | Link | Title | Status |
+|---|---|---|---|
+| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | [#3746](https://github.com/ed-donner/llm_engineering/pull/3746) | Add Day 1 Ollama Llama 3 exercise | Merged |
+| [Sumangal44/ppmm](https://github.com/Sumangal44/ppmm) | [#90](https://github.com/Sumangal44/ppmm/pull/90) | Fix: CLI exits with non-zero status on failure (Issue #42) | Merged |
+| [Jasmeen39/IPO](https://github.com/Jasmeen39/IPO) | [#1](https://github.com/Jasmeen39/IPO/pull/1) | Master | Merged |
+
+### Open Pull Requests
+| Repository | Link | Title | Status |
+|---|---|---|---|
+| [dbpedia/neural-extraction-framework](https://github.com/dbpedia/neural-extraction-framework) | [#58](https://github.com/dbpedia/neural-extraction-framework/pull/58) | Remove sys.path modification from collector tests | Open |
+
+### Issues Created
+| Repository | Link | Title | Status |
+|---|---|---|---|
+| [dbpedia/dbpedia-lookup](https://github.com/dbpedia/dbpedia-lookup) | [#23](https://github.com/dbpedia/dbpedia-lookup/issues/23) | Java version mismatch between pom.xml and source code | Open |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | [#22627](https://github.com/google-gemini/gemini-cli/issues/22627) | Feature request: Mermaid diagram preview for generated mermaid code | Closed |
 
 <!-- END_OSS -->
 
