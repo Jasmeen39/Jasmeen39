@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=3B82F6&center=true&vCenter=true&width=650&lines=Jasmeen+Kaur;Backend+%26+Systems+Engineering;Building+AI-powered+Applications;Open+Source+Contributor" alt="Typing Banner" />
@@ -32,8 +31,8 @@ I'm a final-year Computer Science student at **IIIT Vadodara (2027)** interested
 
 - Currently building **[Gapwise](https://github.com/Jasmeen39/Gapwise)**, an explainable DSA learning-gap detection engine using Go, PostgreSQL, and React.
 - Researching LLM hallucination detection and factual consistency. My work with NIT Kurukshetra resulted in an **accepted IC3AI paper**.
-- Contributing to open source, with merged PRs in **[ppmm](https://github.com/Sumangal44/ppmm/pull/90)** and **[DBpedia](https://github.com/dbpedia/neural-extraction-framework/pull/58)**.
-- Solved **250+ problems on LeetCode and 250+ on CodeChef**, strengthening my problem-solving skills.
+- Contributing to open source, with a merged PR in **[ppmm](https://github.com/Sumangal44/ppmm/pull/90)** and an open PR in **[DBpedia](https://github.com/dbpedia/neural-extraction-framework/pull/58)**.
+- Solved **275+ problems on LeetCode and 270+ on CodeChef**, strengthening my problem-solving skills.
 
 ---
 
@@ -52,7 +51,7 @@ A learning-gap detection platform that analyzes DSA practice history and concept
 </td>
 <td width="50%" valign="top">
 
-### [AI Maintainer Agent](https://github.com/Jasmeen39/ai-maintainer)
+### [AI Maintainer Agent](https://github.com/Jasmeen39/ai-maintainer-agent)
 
 A human-in-the-loop AI agent designed to assist open-source maintainers with repository maintenance workflows.
 
@@ -116,10 +115,10 @@ LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
 
 ## Open Source Contributions
 
-| Project | Contribution |
-|---|---|
-| [ppmm](https://github.com/Sumangal44/ppmm/pull/90) | Rust CLI fix — PR #90 |
-| [DBpedia](https://github.com/dbpedia/neural-extraction-framework/pull/58) | Test harness refactor — PR #58 |
+| Project | Contribution | Status |
+|---|---|---|
+| [ppmm](https://github.com/Sumangal44/ppmm/pull/90) | Rust CLI exit-code fix — PR #90 | Merged |
+| [DBpedia](https://github.com/dbpedia/neural-extraction-framework/pull/58) | Collector test `sys.path` removal — PR #58 | Open |
 
 ---
 
@@ -144,3 +143,4 @@ LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
 **Always learning. Always building.**
 
 </div>
+```[cite: 48, 49, 51, 52, 57, 59]
