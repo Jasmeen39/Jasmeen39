@@ -3,7 +3,7 @@ name: Update Open Source Contributions
 
 on:
   schedule:
-    - cron: "30 3 * * *" # Every day at 9:00 AM IST
+    - cron: "30 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,43 +17,81 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch merged pull requests
+      - name: Fetch contributions
         uses: actions/github-script@v7
         with:
           script: |
             const username = 'Jasmeen39';
 
-            const response =
-              await github.rest.search.issuesAndPullRequests({
-                q: `author:${username} is:pr is:merged`,
-                sort: 'updated',
-                order: 'desc',
-                per_page: 10
+            async function search(query) {
+              const result =
+                await github.rest.search.issuesAndPullRequests({
+                  q: query,
+                  sort: 'updated',
+                  order: 'desc',
+                  per_page: 100
+                });
+
+              return result.data.items;
+            }
+
+            // Fetch merged and currently open PRs separately.
+            const [mergedPRs, openPRs, issues] =
+              await Promise.all([
+                search(`author:${username} is:pr is:merged`),
+                search(`author:${username} is:pr is:open`),
+                search(`author:${username} is:issue`)
+              ]);
+
+            // Remove pull requests from the issue results.
+            const createdIssues = issues.filter(
+              item => !item.pull_request
+            );
+
+            function makeTable(items, type) {
+              if (!items.length) {
+                return '_Nothing to display yet._';
+              }
+
+              const rows = items.map(item => {
+                const repo = item.repository_url
+                  .split('/repos/')[1];
+
+                const repoUrl = `https://github.com/${repo}`;
+
+                const title = item.title
+                  .replace(/\|/g, '\\|')
+                  .replace(/\r?\n/g, ' ');
+
+                const status =
+                  type === 'PR'
+                    ? (item.pull_request?.merged_at
+                        ? 'Merged'
+                        : 'Open')
+                    : item.state === 'open'
+                        ? 'Open'
+                        : 'Closed';
+
+                return `| [${repo}](${repoUrl}) | [#${item.number}](${item.html_url}) | ${title} | ${status} |`;
               });
 
-            const prs = response.data.items;
+              return [
+                '| Repository | Link | Title | Status |',
+                '|---|---|---|---|',
+                ...rows
+              ].join('\n');
+            }
 
-            const rows = prs.map(pr => {
-              const repo = pr.repository_url
-                .split('/repos/')[1];
-
-              const repoUrl = pr.repository_url
-                .replace('api.github.com/repos', 'github.com');
-
-              const title = pr.title
-                .replace(/\|/g, '\\|')
-                .replace(/\r?\n/g, ' ');
-
-              return `| [${repo}](${repoUrl}) | [#${pr.number}](${pr.html_url}) | ${title} |`;
-            });
-
-            const section = prs.length
-              ? [
-                  '| Repository | PR | Contribution |',
-                  '|---|---|---|',
-                  ...rows
-                ].join('\n')
-              : '_No merged pull requests found yet._';
+            const content = [
+              '### Merged Pull Requests',
+              makeTable(mergedPRs, 'PR'),
+              '',
+              '### Open Pull Requests',
+              makeTable(openPRs, 'PR'),
+              '',
+              '### Issues Created',
+              makeTable(createdIssues, 'Issue')
+            ].join('\n');
 
             const fs = require('fs');
             const file = 'README.md';
@@ -70,20 +108,22 @@ jobs:
               endIndex === -1 ||
               endIndex <= startIndex
             ) {
-              core.setFailed('Open source markers not found in README.');
+              core.setFailed('Open source markers not found.');
               return;
             }
 
             const updated =
               readme.slice(0, startIndex + start.length) +
-              '\n\n' +
-              section +
-              '\n\n' +
+              '\n\n' + content + '\n\n' +
               readme.slice(endIndex);
 
             fs.writeFileSync(file, updated);
 
-            core.info(`Found ${prs.length} merged pull requests.`);
+            core.info(
+              `Merged PRs: ${mergedPRs.length}, ` +
+              `Open PRs: ${openPRs.length}, ` +
+              `Issues: ${createdIssues.length}`
+            );
 
       - name: Commit changes
         run: |
