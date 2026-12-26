@@ -114,6 +114,13 @@ LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
 ## Open Source Contributions
 
 <!-- START_OSS -->
+
+| Repository | PR | Contribution |
+|---|---|---|
+| [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) | [#3746](https://github.com/ed-donner/llm_engineering/pull/3746) | Add Day 1 Ollama Llama 3 exercise |
+| [Sumangal44/ppmm](https://github.com/Sumangal44/ppmm) | [#90](https://github.com/Sumangal44/ppmm/pull/90) | Fix: CLI exits with non-zero status on failure (Issue #42) |
+| [Jasmeen39/IPO](https://github.com/Jasmeen39/IPO) | [#1](https://github.com/Jasmeen39/IPO/pull/1) | Master |
+
 <!-- END_OSS -->
 
 ---
