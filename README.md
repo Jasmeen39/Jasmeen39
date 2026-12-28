@@ -125,6 +125,7 @@ LLMs · Hugging Face · Transformers · PEFT · LoRA · QLoRA · RAG · FAISS
 ### Open Pull Requests
 | Repository | Link | Title | Status |
 |---|---|---|---|
+| [dbpedia/neural-extraction-framework](https://github.com/dbpedia/neural-extraction-framework) | [#108](https://github.com/dbpedia/neural-extraction-framework/pull/108) | Add offline ontology-based triple validation | Open |
 | [dbpedia/neural-extraction-framework](https://github.com/dbpedia/neural-extraction-framework) | [#58](https://github.com/dbpedia/neural-extraction-framework/pull/58) | Remove sys.path modification from collector tests | Open |
 
 ### Issues Created
